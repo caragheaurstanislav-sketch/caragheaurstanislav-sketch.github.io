@@ -3,11 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mon portfolio</title>
+  <title>Stanislav Caragheaur – Portfolio BTS SIO</title>
+  <meta name="description" content="Portfolio de Stanislav Caragheaur, étudiant en BTS SIO (Services Informatiques aux Organisations).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Bonjour, je suis Stanislav</h1>
-  <p>Bienvenue sur mon portfolio.</p>
+
+  <header class="nav">
+    <a class="logo" href="#accueil">Stanislav C.</a>
+    <nav>
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="wrap">
+        <p class="hero-role">Étudiant en BTS SIO, 1re année</p>
+        <h1>Stanislav<br>Caragheaur</h1>
+        <p class="hero-text">Je me forme aux métiers de l'informatique : réseaux, développement et gestion des systèmes d'information. Voici mes projets et mon parcours.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+          <a class="btn btn-ghost" href="#contact">Me contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="wrap narrow">
+        <h2>À propos</h2>
+        <p>Je suis en première année de BTS Services Informatiques aux Organisations (SIO). Cette année est commune aux deux options : je découvre autant l'administration des réseaux (SISR) que le développement d'applications (SLAM), avant de choisir ma spécialité en deuxième année.</p>
+        <p>Je recherche un stage pour mettre en pratique ce que j'apprends et découvrir le fonctionnement d'une équipe informatique en entreprise.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="competences">
+      <div class="wrap">
+        <h2>Compétences</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Développement</h3>
+            <ul>
+              <li>HTML et CSS</li>
+              <li>PHP et MySQL</li>
+              <li>Git et GitHub</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Réseaux et systèmes</h3>
+            <ul>
+              <li>Windows et Linux</li>
+              <li>Machines virtuelles</li>
+              <li>Bases du réseau (adressage IP)</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Outils</h3>
+            <ul>
+              <li>VS Code</li>
+              <li>XAMPP</li>
+              <li>Suite Office</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projets">
+      <div class="wrap">
+        <h2>Projets</h2>
+        <p class="lead">Les projets réalisés en cours apparaîtront ici au fur et à mesure.</p>
+        <div class="grid">
+
+          <!-- COPIEZ CE BLOC POUR CHAQUE NOUVEAU PROJET -->
+          <article class="project empty">
+            <h3>Votre premier projet</h3>
+            <p>Décrivez en deux phrases le but du projet et ce que vous avez appris.</p>
+            <p class="tags">Technologies : à compléter</p>
+            <a href="#">Voir le code</a>
+          </article>
+          <!-- FIN DU BLOC -->
+
+          <article class="project empty">
+            <h3>Projet à venir</h3>
+            <p>Un deuxième projet de cours ou personnel prendra sa place ici.</p>
+            <p class="tags">Technologies : à compléter</p>
+            <a href="#">Voir le code</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="wrap narrow">
+        <h2>Contact</h2>
+        <p>Pour un stage, une question ou un échange, écrivez-moi.</p>
+        <ul class="contact-list">
+          <li><a href="mailto:votre-email@exemple.com">votre-email@exemple.com</a></li>
+          <li><a href="https://github.com/caragheaurstanislav-sketch">github.com/caragheaurstanislav-sketch</a></li>
+          <li><a href="https://www.linkedin.com/">LinkedIn (à compléter)</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Stanislav Caragheaur – Portfolio BTS SIO</p>
+  </footer>
+
 </body>
 </html>
