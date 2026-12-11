@@ -1,5 +1,137 @@
+:root {
+  --mer: #aed6dc;
+  --mer-clair: #eaf5f7;
+  --saumon: #ff9a8d;
+  --marine: #4a536b;
+  --marine-fonce: #2b3148;
+  --blanc: #fbfefe;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
-  margin-top: 100px;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--marine-fonce);
+  background: var(--blanc);
+}
+
+h1, h2, h3 {
+  font-family: "Bricolage Grotesque", "DM Sans", Arial, sans-serif;
+  line-height: 1.1;
+  color: var(--marine);
+}
+
+a { color: var(--marine); }
+a:focus-visible, .btn:focus-visible {
+  outline: 3px solid var(--saumon);
+  outline-offset: 3px;
+}
+
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 680px; }
+
+/* Navigation */
+.nav {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: .5rem 1.5rem;
+  padding: .9rem 1.5rem;
+  background: var(--marine);
+}
+.nav a { color: var(--blanc); text-decoration: none; font-weight: 500; }
+.nav nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.nav nav a { padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.nav nav a:hover { border-bottom-color: var(--saumon); }
+.logo { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.15rem; }
+
+/* Accueil */
+.hero { background: var(--mer); padding: 6rem 0 7rem; }
+.hero-role {
+  display: inline-block;
+  background: var(--saumon);
+  color: var(--marine-fonce);
+  font-weight: 700;
+  padding: .3rem .9rem;
+  border-radius: 999px;
+  margin-bottom: 1.5rem;
+}
+.hero h1 {
+  font-size: clamp(3.2rem, 11vw, 7.5rem);
+  font-weight: 800;
+  letter-spacing: -.03em;
+  color: var(--marine);
+  margin-bottom: 1.5rem;
+}
+.hero-text { max-width: 36rem; font-size: 1.2rem; color: var(--marine-fonce); margin-bottom: 2rem; }
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.btn {
+  display: inline-block;
+  padding: .8rem 1.6rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--marine);
+  transition: background .2s, color .2s;
+}
+.btn-primary { background: var(--marine); color: var(--blanc); }
+.btn-primary:hover { background: var(--marine-fonce); }
+.btn-ghost { background: transparent; color: var(--marine); }
+.btn-ghost:hover { background: var(--marine); color: var(--blanc); }
+
+/* Sections */
+.section { padding: 5rem 0; }
+.section.alt { background: var(--mer-clair); }
+.section h2 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1.5rem; }
+.section p + p { margin-top: 1rem; }
+.lead { margin-bottom: 2rem; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--blanc);
+  border-radius: 12px;
+  border-top: 6px solid var(--saumon);
+  padding: 1.5rem;
+}
+.card h3 { font-size: 1.35rem; margin-bottom: .8rem; }
+.card ul { list-style: none; }
+.card li { padding: .25rem 0; }
+
+/* Projets */
+.project {
+  background: var(--mer-clair);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 2px solid var(--mer);
+}
+.project.empty { border-style: dashed; border-color: var(--saumon); background: transparent; }
+.project h3 { font-size: 1.35rem; margin-bottom: .6rem; }
+.project .tags { font-size: .95rem; margin: .8rem 0; font-weight: 500; }
+.project a { font-weight: 700; }
+
+/* Contact */
+.contact-list { list-style: none; margin-top: 1.5rem; }
+.contact-list li { padding: .5rem 0; border-bottom: 1px solid var(--mer); }
+.contact-list a { font-weight: 500; }
+.contact-list a:hover { color: var(--saumon); }
+
+/* Pied de page */
+.footer { background: var(--marine); color: var(--blanc); text-align: center; padding: 1.5rem; }
+
+@media (max-width: 600px) {
+  .hero { padding: 4rem 0 5rem; }
+  .section { padding: 3.5rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
 }
